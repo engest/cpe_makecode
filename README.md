@@ -62,3 +62,10 @@ yellkey.com/little
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_6vig6D3rjeCs
 ##### YellKey Link
 yellkey.com/victim
+
+### Rock Paper Scissors
+#### Project
+https://makecode.com/_Ehu69zbAXP7Y
+
+#### RPS Tutorial
+https://makecode.adafruit.com/#tutorial:https://makecode.com/_gpm59veXy58q
