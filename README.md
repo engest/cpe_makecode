@@ -68,4 +68,4 @@ yellkey.com/victim
 https://makecode.com/_Ehu69zbAXP7Y
 
 #### RPS Tutorial
-https://makecode.adafruit.com/#tutorial:https://makecode.com/_gpm59veXy58q
+https://makecode.adafruit.com/#tutorial:https://makecode.com/_cKwH2w6h0hWp
