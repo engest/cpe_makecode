@@ -24,7 +24,6 @@ When your gadget turns on, let's make sure you start with **Rock** (`1`) ready t
 
 ```blocks
 let my_choice = 1
-let diff = 0
 ```
 
 ## Step 2: Pick Rock with Button A
@@ -37,7 +36,6 @@ Inside it, snap in these four blocks in order:
 4. From the `||light:LIGHT||` drawer, add a `||light:clear||` block at the bottom so your secret color turns off and your opponent can't peek!
 
 ```blocks
-let my_choice = 1
 input.buttonA.onEvent(ButtonEvent.Click, function () {
     my_choice = 1
     light.setAll(0xff0000)
@@ -58,7 +56,6 @@ Update the `||variables:set my_choice to 0||` numbers, `||light:set all pixels t
 | `||input:buttons A+B||` | `3` | Green | Middle G (392) |
 
 ```blocks
-let my_choice = 1
 input.buttonA.onEvent(ButtonEvent.Click, function () {
     my_choice = 1
     light.setAll(0xff0000)
@@ -88,7 +85,6 @@ Inside the `||input:on shake||` block:
 3. Open the `||music:MUSIC||` drawer and snap in a `||music:play sound pew pew||` block right underneath it.
 
 ```blocks
-let my_choice = 1
 input.onGesture(Gesture.Shake, function () {
     network.infraredSendNumber(my_choice)
     music.pewPew.play()
@@ -103,8 +99,6 @@ Next, open the `||math:MATH||` drawer, grab a `||math:0 - 0||` subtraction block
 From the `||variables:VARIABLES||` drawer, drag `||variables:my_choice||` into the left `0` of the `||math:0 - 0||` block. Then drag the `||variables:num||` block directly from the `||network:on infrared received num||` header and drop it into the right `0` so it calculates `||math:my_choice - num||`!
 
 ```blocks
-let diff = 0
-let my_choice = 1
 network.onInfraredReceivedNumber(function (num) {
     diff = my_choice - num
 })
@@ -121,8 +115,6 @@ Open the `||logic:LOGIC||` drawer, grab an `||logic:if true then / else||` block
 2. **For the `||logic:else if||` condition (Win):** From the `||logic:LOGIC||` drawer, drop a `||logic:or||` block into the `||logic:else if||` hexagon. Then grab two `||logic:0 = 0||` blocks from `||logic:LOGIC||` and drop one into the left side of the `||logic:or||` block and one into the right side. Drag `||variables:diff||` from `||variables:VARIABLES||` into the first `0` of both `||logic:0 = 0||` blocks. Set the first comparison to `||logic:diff = 1||` and the second comparison to `||logic:diff = -2||`. Check the Hint to make sure your block matches!
 
 ```blocks
-let diff = 0
-let my_choice = 1
 network.onInfraredReceivedNumber(function (num) {
     diff = my_choice - num
     if (diff == 0) {
@@ -147,8 +139,6 @@ Now let's fill in the lights and sounds for a **Tie**, a **Win**, and a **Loss**
 Finally, at the *very bottom* of `||network:on infrared received num||` (outside of the `||logic:if / else||` block), open the `||control:CONTROL||` drawer (under `||advanced:ADVANCED||`) and add a `||control:wait 4 μs||` block, changing `4` to `2000000`. Right below that, add a `||light:clear||` block from the `||light:LIGHT||` drawer so the board resets for the next round!
 
 ```blocks
-let my_choice = 1
-let diff = 0
 input.buttonA.onEvent(ButtonEvent.Click, function () {
     my_choice = 1
     light.setAll(0xff0000)
