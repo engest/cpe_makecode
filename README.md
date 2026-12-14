@@ -1,6 +1,13 @@
 # cpe_makecode
 Circuit Playground Express tutorials and examples.
 
+## Project Bringup
+Basic example project for students to bring-up their programming environment and learn to program their CPE board.
+### Project Link
+https://makecode.com/_2iRaCk3cdhs6
+### Project Tutorial
+https://makecode.adafruit.com/#tutorial:https://makecode.com/_8PuVLE4PxhWY
+
 ## Projects
 
 ### Motion Alarm
