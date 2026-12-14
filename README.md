@@ -21,65 +21,64 @@ https://makecode.adafruit.com/#tutorial:https://makecode.com/_Ra96ACT4E73k
 ## Week 3 - Digital Fortune Teller (Magic 8-ball)
 
 ### Project Link
-
+https://makecode.com/_WhLDuA27WJ8u
 
 ### Tutorial Link 
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_MtxRDwJDH1C0
 
 
-### Motion Alarm
+## Motion Alarm
 motion-alarm.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_8WJ3iJP5qW78
 
-### Secret Drawer Alarm
+## Secret Drawer Alarm
 secret-drawer-alarm.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_Ds7H51dfgXs5
 
-### Magic Wand
+## Magic Wand
 magic-wand.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_gFH0y5eTveE5
 
-### Human Piano
+## Human Piano
 human-piano.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_5Kr7vHYpLUvy
 
-
-### Gadget Step Tracker
+## Gadget Step Tracker
 gadget-step-tracker.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_JTEKVj4j9bf7
 
-### Digital Level
+## Digital Level
 https://makecode.com/_02FA0bYvqJpY
 
 #### Tortorial
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_1xXVta1hkh6r
 
-### Simon Game
+## Simon Game
 https://makecode.com/_Um4K46Tqw7Yx
 
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_6LC3JxcceFsb
 
-### UART Communicator
+## UART Communicator
 https://makecode.com/_UAz4gJM26Fqh
 
-### IR Laser Virus Tag
+## IR Laser Virus Tag
 
-#### Project
+### Project
 https://makecode.com/_hgjawvdRdi8j
 
-#### Tutorial
+### Tutorial
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_DPaYz18Jx2w9
 
-### IR Laser Tag
+## IR Laser Tag
 
-#### Project
+### Project
 https://makecode.com/_FpX09fM5T7a2
 
-#### Tutorial
+### Tutorial
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_6vig6D3rjeCs
 
-### Rock Paper Scissors
-#### Project
+## Rock Paper Scissors
+### Project
 https://makecode.com/_Ehu69zbAXP7Y
 
 #### Tutorial
