@@ -10,6 +10,14 @@ https://makecode.adafruit.com/#tutorial:https://makecode.com/_8PuVLE4PxhWY
 
 ## Projects
 
+### Week 1 - Sound Effects Device
+
+#### Project Link
+https://makecode.com/_iPkirhC4fJ3j
+
+#### Tutorial
+
+
 ### Motion Alarm
 motion-alarm.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_8WJ3iJP5qW78
