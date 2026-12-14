@@ -26,7 +26,6 @@ https://makecode.com/_WhLDuA27WJ8u
 ### Tutorial Link 
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_MtxRDwJDH1C0
 
-
 ## Motion Alarm
 motion-alarm.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_8WJ3iJP5qW78
@@ -54,12 +53,20 @@ https://makecode.com/_02FA0bYvqJpY
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_1xXVta1hkh6r
 
 ## Simon Game
+
+### Project Link
 https://makecode.com/_Um4K46Tqw7Yx
 
+### Tutorial Link
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_6LC3JxcceFsb
 
 ## UART Communicator
+
+### Project Link
 https://makecode.com/_UAz4gJM26Fqh
+
+### Tutorial
+https://makecode.adafruit.com/#tutorial:https://makecode.com/_4ph61r9A4eY1
 
 ## IR Laser Virus Tag
 
