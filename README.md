@@ -1,22 +1,31 @@
 # cpe_makecode
 Circuit Playground Express tutorials and examples.
 
-## Project Bringup
+## Week 1 - Project Bringup
 Basic example project for students to bring-up their programming environment and learn to program their CPE board.
+
 ### Project Link
 https://makecode.com/_2iRaCk3cdhs6
-### Project Tutorial
+
+### Tutorial
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_8PuVLE4PxhWY
 
-## Projects
-
-### Week 1 - Sound Effects Device
+## Week 2 - Sound Effects Device
 
 #### Project Link
 https://makecode.com/_iPkirhC4fJ3j
 
-#### Tutorial
+#### Tutorial Link
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_Ra96ACT4E73k
+
+## Week 3 - Digital Fortune Teller (Magic 8-ball)
+
+### Project Link
+
+
+### Tutorial Link 
+https://makecode.adafruit.com/#tutorial:https://makecode.com/_MtxRDwJDH1C0
+
 
 ### Motion Alarm
 motion-alarm.md
@@ -34,9 +43,6 @@ https://makecode.adafruit.com/#tutorial:https://makecode.com/_gFH0y5eTveE5
 human-piano.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_5Kr7vHYpLUvy
 
-### Digital Fortune Teller
-digital-fortune-teller.md
-https://makecode.adafruit.com/#tutorial:https://makecode.com/_MtxRDwJDH1C0
 
 ### Gadget Step Tracker
 gadget-step-tracker.md
