@@ -26,6 +26,22 @@ https://makecode.com/_WhLDuA27WJ8u
 ### Tutorial Link 
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_MtxRDwJDH1C0
 
+## Week 4 - Digital Level
+
+### Project Link
+https://makecode.com/_02FA0bYvqJpY
+
+#### Tortorial
+https://makecode.adafruit.com/#tutorial:https://makecode.com/_1xXVta1hkh6r
+
+## Week 5 & 6 - Simon Game
+
+### Project Link
+https://makecode.com/_Um4K46Tqw7Yx
+
+### Tutorial Link
+https://makecode.adafruit.com/#tutorial:https://makecode.com/_6LC3JxcceFsb
+
 ## Motion Alarm
 motion-alarm.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_8WJ3iJP5qW78
@@ -45,20 +61,6 @@ https://makecode.adafruit.com/#tutorial:https://makecode.com/_5Kr7vHYpLUvy
 ## Gadget Step Tracker
 gadget-step-tracker.md
 https://makecode.adafruit.com/#tutorial:https://makecode.com/_JTEKVj4j9bf7
-
-## Digital Level
-https://makecode.com/_02FA0bYvqJpY
-
-#### Tortorial
-https://makecode.adafruit.com/#tutorial:https://makecode.com/_1xXVta1hkh6r
-
-## Simon Game
-
-### Project Link
-https://makecode.com/_Um4K46Tqw7Yx
-
-### Tutorial Link
-https://makecode.adafruit.com/#tutorial:https://makecode.com/_6LC3JxcceFsb
 
 ## UART Communicator
 
